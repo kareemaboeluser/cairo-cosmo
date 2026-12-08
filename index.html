@@ -63,11 +63,11 @@ h1 em{font-style:normal;color:var(--lemon)}
 .mq__it{display:inline-flex;align-items:center;gap:14px;padding-inline:26px;font-family:'Alexandria',sans-serif;
   font-weight:800;font-size:clamp(15px,1.7vw,21px)}
 .mq__it::after{content:"";width:10px;height:10px;background:var(--orange);border-radius:50%;display:inline-block}
-.mq__hint{position:absolute;inset-inline-end:10px;inset-block-start:50%;transform:translateY(-50%);font-size:11px;
-  background:#111;color:var(--lemon);padding:4px 9px;letter-spacing:0}
-.mq__pause{position:absolute;inset-inline-start:10px;inset-block-start:50%;transform:translateY(-50%);
-  background:#111;color:var(--lemon);border:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:11.5px;
-  padding:6px 10px;cursor:pointer}
+.mqbar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#111;color:var(--lemon);
+  padding:7px 16px;font-size:11.5px}
+.mqbar button{background:transparent;border:1px solid var(--lemon);color:var(--lemon);
+  font-family:'IBM Plex Sans Arabic',sans-serif;font-size:11.5px;padding:4px 11px;cursor:pointer}
+.mqbar button[aria-pressed="true"]{background:var(--lemon);color:#111}
 
 /* sections */
 .sec{padding-block:120px 0}
@@ -138,7 +138,7 @@ h1 em{font-style:normal;color:var(--lemon)}
   .hero{min-height:calc(100vh - 90px)}
   .hero__in{padding-inline:18px}
   .wrap{padding-inline:18px}
-  .mq__hint{display:none}
+  .mqbar span{display:none}
 }
 </style>
 </head>
@@ -180,12 +180,14 @@ h1 em{font-style:normal;color:var(--lemon)}
     </div>
   </section>
 
+  <div class="mqbar">
+    <span>حرّك المؤشر لتغيير سرعة الشريط · يتوقف عند المرور عليه أو التركيز داخله</span>
+    <button id="mqPause" type="button" aria-pressed="false">إيقاف الحركة</button>
+  </div>
   <div class="mq" id="mq" tabindex="0" aria-label="شريط الخدمات المتحرك">
     <div class="mq__row" id="mqRow">
       <span class="mq__it">ليزر إزالة الشعر</span><span class="mq__it">بوتوكس وفيلر</span><span class="mq__it">هايفو (HIFU)</span><span class="mq__it">هيدرافيشل</span><span class="mq__it">علاج التصبغات وآثار الحبوب</span><span class="mq__it">ليزر إزالة الشعر</span><span class="mq__it">بوتوكس وفيلر</span><span class="mq__it">هايفو (HIFU)</span><span class="mq__it">هيدرافيشل</span><span class="mq__it">علاج التصبغات وآثار الحبوب</span>
     </div>
-    <button class="mq__pause" id="mqPause" type="button" aria-pressed="false">إيقاف الحركة</button>
-    <span class="mq__hint">حرّك المؤشر لتغيير السرعة</span>
   </div>
 
   <section class="sec" id="services">

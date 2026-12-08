@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>مركز القاهرة الطبي للتجميل والليزر — خمسة فروع وثلاثة استشاريين</title>
+<meta name="description" content="مركز القاهرة الطبي للتجميل والليزر: خمس خدمات منشورة، خمسة فروع، ثلاثة استشاريي جراحة تجميل، وأجهزة كانديلا جنتل ماكس برو وديكا.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root{
+  --paper:#F5F1EA;--black:#111111;--orange:#FF4D2E;--lemon:#E4FF3A;--white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;padding-top:26px;background:var(--paper);color:var(--black);
+  font-family:'IBM Plex Sans Arabic','Inter',sans-serif;font-size:18px;line-height:1.85;letter-spacing:0}
+h1,h2,h3{margin:0;font-family:'Alexandria','IBM Plex Sans Arabic',sans-serif;font-weight:800;letter-spacing:0}
+p{margin:0}
+a{color:inherit}
+.dig{font-family:'Anton','Inter',sans-serif;font-weight:400;letter-spacing:0;direction:ltr;display:inline-block}
+.dbar{position:fixed;top:0;left:0;right:0;height:26px;display:flex;align-items:center;justify-content:center;
+  font-size:12.5px;background:var(--black);color:var(--lemon);z-index:90}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--lemon);color:#111;padding:12px 18px;z-index:120}
+.skip:focus{inset-inline-start:12px}
+.wrap{width:100%;max-width:1440px;margin-inline:auto;padding-inline:28px}
+
+/* header */
+.hd{position:sticky;top:26px;z-index:80;background:var(--black);color:var(--paper)}
+.hd__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.hd__b{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.hd__m{width:34px;height:34px;flex:0 0 34px;background:var(--orange);color:#111;display:grid;place-items:center;
+  font-family:'Anton',sans-serif;font-size:15px;direction:ltr}
+.hd__n{font-family:'Alexandria',sans-serif;font-weight:800;font-size:15px;white-space:nowrap;line-height:1.3}
+.hd__nav{display:flex;gap:22px;font-size:14px}
+.hd__nav a{text-decoration:none;opacity:.85}
+.hd__nav a:hover{opacity:1;color:var(--lemon)}
+.hd__off{min-height:42px;display:inline-flex;align-items:center;padding:0 16px;background:var(--lemon);color:#111;
+  text-decoration:none;font-size:13.5px;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 90px);display:flex;align-items:flex-end;overflow:hidden;background:#111}
+.hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;opacity:.92;
+  will-change:transform}
+.hero__veil{position:absolute;inset:0;background:linear-gradient(to top,rgba(17,17,17,.92) 0%,rgba(17,17,17,.55) 42%,rgba(17,17,17,.15) 100%)}
+.hero__in{position:relative;width:100%;max-width:1440px;margin-inline:auto;padding:0 28px 26px;color:var(--paper)}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;background:var(--orange);color:#111;
+  padding:7px 14px;margin-block-end:22px}
+h1{font-size:clamp(38px,8.4vw,124px);line-height:.95;max-width:22ch}
+h1 .ln{display:block;overflow:hidden}
+h1 .ln span{display:block;clip-path:inset(0 0 100% 0);transform:translateY(6px);
+  transition:clip-path .62s cubic-bezier(.2,.7,.2,1),transform .62s cubic-bezier(.2,.7,.2,1)}
+.hero.on h1 .ln span{clip-path:inset(0 0 0 0);transform:none}
+.hero.on h1 .ln:nth-child(2) span{transition-delay:.1s}
+.hero.on h1 .ln:nth-child(3) span{transition-delay:.2s}
+h1 em{font-style:normal;color:var(--lemon)}
+.hero__sub{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-block-start:26px;font-size:15px;color:#E9E3D6}
+.hero__sub b{color:#fff;font-weight:500}
+
+/* marquee */
+.mq{position:relative;background:var(--lemon);color:#111;border-block:2px solid #111;overflow:hidden;padding-block:12px}
+.mq__row{display:flex;gap:0;white-space:nowrap;will-change:transform}
+.mq__it{display:inline-flex;align-items:center;gap:14px;padding-inline:26px;font-family:'Alexandria',sans-serif;
+  font-weight:800;font-size:clamp(15px,1.7vw,21px)}
+.mq__it::after{content:"";width:10px;height:10px;background:var(--orange);border-radius:50%;display:inline-block}
+.mq__hint{position:absolute;inset-inline-end:10px;inset-block-start:50%;transform:translateY(-50%);font-size:11px;
+  background:#111;color:var(--lemon);padding:4px 9px;letter-spacing:0}
+.mq__pause{position:absolute;inset-inline-start:10px;inset-block-start:50%;transform:translateY(-50%);
+  background:#111;color:var(--lemon);border:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:11.5px;
+  padding:6px 10px;cursor:pointer}
+
+/* sections */
+.sec{padding-block:120px 0}
+.sec__hd{display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  border-block-end:2px solid #111;padding-block-end:16px}
+.sec__hd h2{font-size:clamp(30px,4.4vw,64px);line-height:1.02}
+.sec__hd p{font-size:14px;color:#4A453C;max-width:42ch}
+
+/* services poster grid */
+.svc{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-block-start:28px}
+.svc__c{border:2px solid #111;padding:22px 20px 26px;background:var(--white);position:relative;min-height:230px;
+  display:flex;flex-direction:column;justify-content:space-between;transition:background .2s,color .2s}
+.svc__c:nth-child(1){grid-column:span 3;background:var(--black);color:var(--paper)}
+.svc__c:nth-child(2){grid-column:span 3;background:var(--orange);color:#111}
+.svc__c:nth-child(3){grid-column:span 2}
+.svc__c:nth-child(4){grid-column:span 2}
+.svc__c:nth-child(5){grid-column:span 2;background:var(--lemon)}
+.svc__c .n{font-family:'Anton',sans-serif;font-size:34px;line-height:1;direction:ltr;opacity:.85}
+.svc__c h3{font-size:clamp(18px,2vw,25px);line-height:1.25}
+.svc__c p{font-size:14px;margin-block-start:10px;opacity:.9}
+.svc__c:nth-child(1) p{color:#D9D2C4}
+
+/* branches */
+.br{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-block-start:28px}
+.br__c{border:2px solid #111;padding:22px;background:var(--white);position:relative}
+.br__c .t{font-family:'Anton',sans-serif;font-size:13px;letter-spacing:0;direction:ltr;background:#111;color:var(--lemon);
+  display:inline-block;padding:4px 9px}
+.br__c h3{font-size:20px;margin-block:12px 8px}
+.br__c p{font-size:14px;color:#3A352C}
+.br__c .alt{margin-block-start:12px;padding-block-start:10px;border-block-start:1px dashed #B9B2A4;font-size:13px;color:#5C564A}
+.br__c .alt b{display:block;font-weight:500;color:#111}
+.br__c--wide{grid-column:span 3;background:var(--black);color:var(--paper);border-color:#111}
+.br__c--wide p{color:#D9D2C4}
+.br__c--wide .alt{color:#BDB6A8;border-color:#3A3A3A}
+.br__c--wide .alt b{color:var(--lemon)}
+
+/* doctors */
+.dc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-block-start:28px}
+.dc__c{border:2px solid #111;padding:24px 22px;background:var(--paper)}
+.dc__c .n{font-family:'Anton',sans-serif;font-size:15px;color:var(--orange);direction:ltr}
+.dc__c h3{font-size:clamp(19px,2vw,26px);margin-block:10px 6px}
+.dc__c p{font-size:14px;color:#4A453C}
+
+/* note / facts */
+.note{margin-block-start:28px;border:2px solid #111;padding:24px;background:var(--lemon)}
+.note h3{font-size:20px;margin-block-end:8px}
+.note p{font-size:14.5px;color:#2A271F}
+.note ul{margin:10px 0 0;padding-inline-start:20px;font-size:14px;color:#2A271F}
+
+/* footer */
+.ft{margin-block-start:120px;background:var(--black);color:var(--paper);padding-block:40px 48px}
+.ft__in{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-start}
+.ft p{font-size:13px;color:#BDB6A8;max-width:60ch;line-height:1.8}
+.ft a{color:var(--lemon)}
+.ft .big{font-family:'Anton',sans-serif;font-size:clamp(28px,6vw,64px);color:var(--lemon);direction:ltr;line-height:1}
+
+@media (max-width:1100px){
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .svc__c,.svc__c:nth-child(n){grid-column:span 1}
+  .br,.dc{grid-template-columns:repeat(2,1fr)}
+  .br__c--wide{grid-column:span 2}
+}
+@media (max-width:760px){
+  .sec{padding-block:80px 0}
+  .hd__nav{display:none}
+  .svc,.br,.dc{grid-template-columns:1fr}
+  .br__c--wide{grid-column:span 1}
+  .hero{min-height:calc(100vh - 90px)}
+  .hero__in{padding-inline:18px}
+  .wrap{padding-inline:18px}
+  .mq__hint{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div class="dbar" role="note">نسخة تجريبية غير رسمية</div>
+
+<header class="hd">
+  <div class="wrap hd__in">
+    <a class="hd__b" href="#top">
+      <span class="hd__m" aria-hidden="true">CC</span>
+      <span class="hd__n">مركز القاهرة الطبي للتجميل والليزر</span>
+    </a>
+    <nav class="hd__nav" aria-label="أقسام الصفحة">
+      <a href="#services">الخدمات</a>
+      <a href="#branches">الفروع</a>
+      <a href="#doctors">الأطباء</a>
+    </nav>
+    <a class="hd__off" href="https://cairocosmo.online" rel="noopener">الموقع الرسمي</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <img class="hero__img" id="heroImg" src="assets/img/hero-fluid.jpg" alt="صورة مجردة بألوان الأسود والبرتقالي" width="1600" height="2133">
+    <div class="hero__veil"></div>
+    <div class="hero__in">
+      <span class="kick">تجميل وجلدية وليزر — القاهرة والجيزة والدقهلية</span>
+      <h1>
+        <span class="ln"><span>خمس خدمات منشورة،</span></span>
+        <span class="ln"><span>خمسة فروع، و<em>ثلاثة استشاريين</em>.</span></span>
+        <span class="ln"><span>كل ما هنا من الموقع الرسمي.</span></span>
+      </h1>
+      <div class="hero__sub">
+        <span>أجهزة منشورة: <b>Candela GentleMax Pro</b> و<b>ديكا</b></span>
+        <span>ترخيص وزارة الصحة <b class="dig">48291/2026</b></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="mq" id="mq" tabindex="0" aria-label="شريط الخدمات المتحرك">
+    <div class="mq__row" id="mqRow">
+      <span class="mq__it">ليزر إزالة الشعر</span><span class="mq__it">بوتوكس وفيلر</span><span class="mq__it">هايفو (HIFU)</span><span class="mq__it">هيدرافيشل</span><span class="mq__it">علاج التصبغات وآثار الحبوب</span><span class="mq__it">ليزر إزالة الشعر</span><span class="mq__it">بوتوكس وفيلر</span><span class="mq__it">هايفو (HIFU)</span><span class="mq__it">هيدرافيشل</span><span class="mq__it">علاج التصبغات وآثار الحبوب</span>
+    </div>
+    <button class="mq__pause" id="mqPause" type="button" aria-pressed="false">إيقاف الحركة</button>
+    <span class="mq__hint">حرّك المؤشر لتغيير السرعة</span>
+  </div>
+
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>الخدمات الخمس</h2>
+        <p>الخدمات كما ينشرها المركز، بلا أسعار أو مدد: الموقع لا ينشر أي سعر أو عدد جلسات.</p>
+      </div>
+      <div class="svc">
+        <div class="svc__c">
+          <span class="n">01</span>
+          <div>
+            <h3>ليزر إزالة الشعر</h3>
+            <p>تقليل نمو الشعر تدريجيًا، بخطة جلسات حسب نوع البشرة والشعر.</p>
+          </div>
+        </div>
+        <div class="svc__c">
+          <span class="n">02</span>
+          <div>
+            <h3>بوتوكس وفيلر</h3>
+            <p>تخفيف خطوط التعبير واستعادة الامتلاء بنتائج تُوصف على الموقع بأنها طبيعية.</p>
+          </div>
+        </div>
+        <div class="svc__c">
+          <span class="n">03</span>
+          <div>
+            <h3>هايفو (HIFU)</h3>
+            <p>شد غير جراحي بالموجات فوق الصوتية لرفع الوجه والرقبة مع تحفيز الكولاجين.</p>
+          </div>
+        </div>
+        <div class="svc__c">
+          <span class="n">04</span>
+          <div>
+            <h3>تنظيف بشرة (هيدرافيشل)</h3>
+            <p>تنظيف عميق وترطيب، بأنواع جلسات متعددة تُختار حسب نوع البشرة.</p>
+          </div>
+        </div>
+        <div class="svc__c">
+          <span class="n">05</span>
+          <div>
+            <h3>علاج التصبغات وآثار الحبوب</h3>
+            <p>خطة لتوحيد لون البشرة وتقليل التصبغات وآثار الحبوب تدريجيًا.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="branches">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>الفروع</h2>
+        <p>خمسة عناوين منشورة. والموقع نفسه يذكر في موضع آخر أن الفروع «ثلاثة كبرى» — والصفحة تعرض النسختين ولا تختار.</p>
+      </div>
+      <div class="br">
+        <div class="br__c">
+          <span class="t">01 SHERATON</span>
+          <h3>الشيراتون</h3>
+          <p>11 شارع الأديب علي أدهم، شيراتون المطار، النزهة، القاهرة.</p>
+          <div class="alt"><b>وصف ثانٍ على نفس الموقع</b>مساكن شيراتون، بجوار الأكاديمية البحرية.</div>
+        </div>
+        <div class="br__c">
+          <span class="t">02 DOKKI</span>
+          <h3>الدقي</h3>
+          <p>7 شارع السد العالي، الدقي، الجيزة.</p>
+          <div class="alt"><b>وصف ثانٍ على نفس الموقع</b>شارع مصدق، بالقرب من محطة المترو.</div>
+        </div>
+        <div class="br__c">
+          <span class="t">03 6TH OF OCT</span>
+          <h3>6 أكتوبر</h3>
+          <p>30 المحور المركزي، السادس من أكتوبر، الجيزة.</p>
+          <div class="alt"><b>وصف ثانٍ على نفس الموقع</b>المحور المركزي، زايد وأكتوبر.</div>
+        </div>
+        <div class="br__c">
+          <span class="t">04 MANSOURA</span>
+          <h3>المنصورة</h3>
+          <p>8 شارع الجمهورية، المنصورة، الدقهلية.</p>
+        </div>
+        <div class="br__c">
+          <span class="t">05 SHUBRA</span>
+          <h3>شبرا</h3>
+          <p>145 شارع شبرا، القاهرة.</p>
+        </div>
+        <div class="br__c br__c--wide">
+          <span class="t">NOTE</span>
+          <h3>«3 فروع كبرى بالقاهرة: شيراتون • الدقي • 6 أكتوبر»</h3>
+          <p>هذه هي الجملة التي ينشرها الموقع في موضع آخر، بينما تعرض قائمة الفروع خمسة عناوين. لم يُحذف أي فرع من عندنا، ولم يُضف فرع.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="doctors">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>الأطباء</h2>
+        <p>الصفة المنشورة للثلاثة واحدة: استشاري جراحة التجميل.</p>
+      </div>
+      <div class="dc">
+        <div class="dc__c"><span class="n">01</span><h3>أ.د. باسم زكي</h3><p>استشاري جراحة التجميل.</p></div>
+        <div class="dc__c"><span class="n">02</span><h3>أ.د. أحمد الشريف</h3><p>استشاري جراحة التجميل.</p></div>
+        <div class="dc__c"><span class="n">03</span><h3>أ.د. ناهد سمير</h3><p>استشاري جراحة التجميل.</p></div>
+      </div>
+      <div class="note">
+        <h3>ما لا ينشره الموقع</h3>
+        <p>لا ينشر الموقع رقم هاتف ولا بريدًا ولا مواعيد عمل، فلم تُضف هذه الصفحة أيًّا منها. المنشور هو:</p>
+        <ul>
+          <li>ترخيص وزارة الصحة 48291/2026.</li>
+          <li>سجل تجاري 184920، ونقابة الأطباء.</li>
+          <li>أجهزة كانديلا جنتل ماكس برو وديكا.</li>
+        </ul>
+        <p style="margin-block-start:10px">الحجز والاستفسار عبر الموقع الرسمي: <a href="https://cairocosmo.online" rel="noopener">cairocosmo.online</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap ft__in">
+    <p>هذه صفحة تجريبية غير رسمية أُعدّت لعرض تصميم، وليست الموقع الرسمي للمركز. كل المعلومات مأخوذة من <a href="https://cairocosmo.online" rel="noopener">cairocosmo.online</a>، والمرجع في أي تفاصيل هو الموقع الرسمي والمركز.</p>
+    <span class="big">CAIRO COSMO</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var hero=document.querySelector('.hero');
+  setTimeout(function(){ hero.classList.add('on'); },120);
+
+  var row=document.getElementById('mqRow'), mq=document.getElementById('mq');
+  var x=0, base=46, speed=base, target=base, paused=false, manualPause=false, half=0;
+  function measure(){ half=row.scrollWidth/2; }
+  measure(); window.addEventListener('resize',measure);
+  window.addEventListener('pointermove',function(e){
+    var cx=window.innerWidth/2, d=(e.clientX-cx)/cx;
+    target=base+Math.abs(d)*260;
+  },{passive:true});
+  mq.addEventListener('pointerenter',function(){ paused=true; });
+  mq.addEventListener('pointerleave',function(){ paused=false; });
+  mq.addEventListener('focusin',function(){ paused=true; });
+  mq.addEventListener('focusout',function(){ paused=false; });
+  var pb=document.getElementById('mqPause');
+  pb.addEventListener('click',function(){
+    manualPause=!manualPause;
+    pb.setAttribute('aria-pressed',manualPause?'true':'false');
+    pb.textContent=manualPause?'تشغيل الحركة':'إيقاف الحركة';
+  });
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){ manualPause=true; pb.setAttribute('aria-pressed','true'); pb.textContent='تشغيل الحركة'; }
+  var last=performance.now();
+  function tick(now){
+    var dt=Math.min(64,now-last); last=now;
+    speed+= (target-speed)*0.08;
+    if(!paused && !manualPause){
+      x-= speed*dt/1000;
+      if(half>0 && -x>=half) x+=half;
+      row.style.transform='translate3d('+x.toFixed(2)+'px,0,0)';
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
